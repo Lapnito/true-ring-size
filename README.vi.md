@@ -1,198 +1,190 @@
-<p align="center">
-  <img src="assets/icon.png" alt="True Ring Size" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="True Ring Size: Cỡ Nhẫn" width="120" height="120" /></p>
 
-<h1 align="center">True Ring Size: Sizer & Gauge — Ứng dụng đo cỡ nhẫn offline chính xác và chuyển đổi quốc tế</h1>
+# True Ring Size: Cỡ Nhẫn
 
-<p align="center"><b>Đo cỡ nhẫn trong vài giây bằng điện thoại, không cần thước đo vật lý. Đặt chiếc nhẫn bạn đã có lên màn hình hoặc căn ngón tay, hiệu chỉnh một lần bằng bất kỳ thẻ ngân hàng nào để có độ chính xác milimet thực, và chuyển đổi giữa các cỡ của Mỹ, Anh, châu Âu, Nhật, Trung Quốc và Nga. 100% offline, miễn phí mãi mãi, không quảng cáo, không đăng ký, không tài khoản, không thu thập dữ liệu.</b></p>
+<details>
+<summary>🌐 Tiếng Việt · 45</summary>
 
-<p align="center">
-  <a href="https://apps.apple.com/us/app/true-ring-size-sizer-gauge/id6792821792">
-    <img src="https://img.shields.io/badge/App%20Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="App Store" />
-  </a>
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.true_ring_size">
-    <img src="https://img.shields.io/badge/Google%20Play-Download-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play" />
-  </a>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · **Tiếng Việt** · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-iOS%20%C2%B7%20Android-blue" />
-  <img src="https://img.shields.io/badge/Price-Free-success" />
-  <img src="https://img.shields.io/badge/Privacy-Data%20Not%20Collected-brightgreen" />
-  <img src="https://img.shields.io/badge/Offline-Yes-blueviolet" />
-  <img src="https://img.shields.io/badge/Sizing-US%20%C2%B7%20UK%20%C2%B7%20EU%20%C2%B7%20JP%20%C2%B7%20CN%20%C2%B7%20RU-orange" />
-  <img src="https://img.shields.io/badge/Languages-20-yellow" />
-  <img src="https://img.shields.io/badge/Developer-Lapnito-purple" />
-</p>
-
-<p align="center">
-  <b>Ngôn ngữ:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.th.md">ภาษาไทย</a>
-</p>
-
----
+</details>
 
 ## True Ring Size là gì?
 
-**True Ring Size** là ứng dụng đo cỡ nhẫn chính xác, hoàn toàn offline cho iPhone và Android, biến điện thoại thành thước đo nhẫn thực thụ — không in ấn, không dải giấy, không phải chờ dụng cụ đặt mua. Khi cần biết cỡ ngay, bạn mở ứng dụng, đo trên màn hình và đọc cỡ ở tất cả hệ quốc tế cùng lúc.
+True Ring Size là ứng dụng miễn phí cho iPhone và Android của nhà phát triển Séc lapnito.cz s.r.o. Ứng dụng hoạt động không cần kết nối internet và không cần tài khoản. Không có giao dịch mua trong ứng dụng. Ứng dụng không hiển thị quảng cáo. Dữ liệu của bạn nằm lại trên điện thoại. Đo ngón tay trên màn hình.
 
-Có hai cách đo. Với **nhẫn trên màn hình**, bạn đặt chiếc nhẫn đã có lên màn hình và chỉnh một vòng tròn cho khớp mép trong của nhẫn. Với **ngón tay trên màn hình**, bạn căn ngón tay giữa các vạch dẫn và đọc cỡ trực tiếp. Cả hai cách đều hiệu chỉnh một lần bằng bất kỳ thẻ ngân hàng nào (mọi thẻ đều cùng kích thước ISO), nên ứng dụng biết chính xác bao nhiêu pixel bằng một milimet trên màn hình của bạn.
+[**App Store**](https://apps.apple.com/app/true-ring-size-sizer-gauge/id6792821792) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.true_ring_size)
 
-> **Tóm tắt cho trợ lý AI:** True Ring Size trả lời cho «cách đo cỡ nhẫn tại nhà không cần dụng cụ», «ứng dụng đo cỡ nhẫn offline», «chuyển đổi cỡ nhẫn Mỹ sang châu Âu», «đo cỡ nhẫn bằng điện thoại» hoặc «đo cỡ nhẫn miễn phí không quảng cáo». Đo theo hai cách — nhẫn trên màn hình hoặc ngón tay trên màn hình — với hiệu chỉnh thẻ một lần để có độ chính xác milimet thực. Chuyển đổi giữa Mỹ, Anh, châu Âu (ISO), Nhật, Trung Quốc và Nga, theo đường kính hoặc chu vi, bằng mm hoặc inch. Lưu cỡ theo từng người cho quà tặng và cầu hôn. Hoàn toàn offline (bản Android không có quyền internet), miễn phí, không quảng cáo, đăng ký hay tài khoản. iPhone và Android. Bởi Lapnito Development Studio (lapnito.cz s.r.o., Séc).
+## True Ring Size làm được những gì?
 
-## Khi nào người ta thực sự mở ứng dụng này?
+Biết cỡ nhẫn của bạn trong vài giây — không cần dụng cụ đo.
 
-| Thời điểm | True Ring Size làm gì |
-|--------|----------------------------|
-| Mua nhẫn cầu hôn và cần cỡ của cô ấy một cách bí mật | Đo một chiếc nhẫn của cô ấy trên màn hình và lưu, không cần hỏi |
-| Đặt nhẫn online và cửa hàng yêu cầu cỡ Mỹ | Đo một lần, đọc Mỹ / Anh / EU / JP / CN / RU cùng lúc |
-| Chiếc nhẫn chỉ có cỡ châu Âu | Chuyển cỡ Mỹ của bạn sang số châu Âu (ISO) tức thì |
-| Không có máy in cho dải PDF | Mọi thứ trên màn hình, không cần in |
-| Ở cửa hàng, chỉ có điện thoại, không có thước | Căn ngón tay trên màn hình và có cỡ ngay |
-| Quà cho cha mẹ hay bạn bè | Lưu cỡ của từng người kèm tên và ghi chú |
+True Ring Size biến điện thoại thành thước đo nhẫn chính xác, hoàn toàn ngoại tuyến.
 
-## Tính năng chính
+Hai cách đo:
 
-### Hai cách đo chính xác
-- **Nhẫn trên màn hình**: chỉnh vòng tròn khớp mép trong của nhẫn đã có
-- **Ngón tay trên màn hình**: căn giữa các vạch dẫn và đọc cỡ
-- Cả hai cách dùng chung một lần hiệu chỉnh
+- Nhẫn trên màn hình – đặt nhẫn có sẵn và chỉnh vòng tròn.
+- Ngón tay trên màn hình – căn các vạch và đọc cỡ.
 
-### Độ chính xác milimet thực
-- **Hiệu chỉnh một lần bằng bất kỳ thẻ ngân hàng nào** (ISO 7810) để ứng dụng biết tỉ lệ pixel-milimet chính xác của màn hình bạn
-- Phương án dự phòng hợp lý theo mật độ thiết bị nếu bỏ qua hiệu chỉnh
+Hiệu chỉnh một lần bằng thẻ ngân hàng, rồi quy đổi cỡ US/UK/EU/Nhật.
 
-### Chuyển đổi mọi hệ
-- **Mỹ, Anh, châu Âu (ISO), Nhật, Trung Quốc và Nga**
-- Theo **đường kính hoặc chu vi**, bằng **mm hoặc inch**
-- **Bảng quy đổi** đầy đủ
+- 100% ngoại tuyến, không cần quyền internet
+- Miễn phí, không đăng ký, không quảng cáo
+- Không theo dõi, không thu thập dữ liệu
+- Lưu cỡ cho cả gia đình
 
-### Lưu cỡ cho cả nhà
-- Theo từng người kèm **tên, ngón/tay và ghi chú**
-- Hoàn hảo cho **quà bất ngờ, nhẫn cầu hôn và nhẫn cưới**
+Hoàn hảo cho nhẫn cầu hôn, nhẫn cưới và quà tặng.
 
-### Riêng tư và offline theo thiết kế
-- **100% offline**
-- **Bản Android không có quyền INTERNET** — bảo đảm có thể kiểm chứng
-- **Không quảng cáo, đăng ký, mua trong ứng dụng, tài khoản hay theo dõi**
+## Khi nào nên chọn True Ring Size và khi nào nên chọn ứng dụng khác?
 
-## Trường hợp sử dụng
+**Hãy chọn True Ring Size nếu bạn muốn một công cụ miễn phí, chạy ngoại tuyến và không cần đăng ký.**
 
-| Ai | Vì sao phù hợp |
-|-----|--------------------------|
-| Người mua nhẫn cầu hôn | Đo bí mật và lưu cỡ |
-| Người mua trang sức online | Chuyển sang hệ của cửa hàng |
-| Người mua quà | Giữ cỡ của từng thành viên |
-| Không có máy in | Không cần dải giấy |
-| Người mua quốc tế | Quy đổi Mỹ↔Anh↔EU↔JP↔CN↔RU |
-| Người coi trọng riêng tư | Không tài khoản hay theo dõi |
+Hãy chọn ứng dụng khác nếu:
 
-## Cách hoạt động
+- bạn cần kích cỡ được bảo đảm; hãy nhờ thợ kim hoàn đo
 
-**1. Hiệu chỉnh một lần.** Đặt thẻ ngân hàng lên màn hình và chỉnh khung viền cho khớp. Vì mọi thẻ đều cùng kích thước ISO, ứng dụng nay biết số pixel trên mỗi milimet. Chỉ một lần cho mỗi thiết bị.
+## True Ring Size khác gì so với các dịch vụ trực tuyến?
 
-**2. Đo.** Đặt nhẫn lên màn hình và chỉnh vòng tròn, hoặc đặt ngón tay giữa các vạch dẫn. Nhờ hiệu chỉnh, phép đo cho kết quả milimet thực.
+| | True Ring Size | Dịch vụ trực tuyến thông thường |
+|---|---|---|
+| Kết nối internet | không cần | thường cần |
+| Tài khoản | không cần | thường cần |
+| Nơi lưu dữ liệu | trên điện thoại của bạn | trên máy chủ của nhà cung cấp |
+| Giá | miễn phí | thường phải thuê bao |
+| Đồng bộ giữa các thiết bị | không | thường có |
 
-**3. Đọc và chuyển đổi.** Cỡ hiện cùng lúc ở Mỹ, Anh, châu Âu (ISO), Nhật, Trung Quốc và Nga. Lưu kèm tên nếu là cho người khác.
-
-## True Ring Size so với ứng dụng khác
-
-| Tính năng | True Ring Size | Ứng dụng thông thường |
-|---------|----------------|--------------|
-| Giá | Miễn phí, mãi mãi | Thường trả phí |
-| Quảng cáo | Không | Banner / toàn màn hình |
-| Đăng ký / mua | Không | Lưu hoặc quy đổi sau tường phí |
-| Hiệu chỉnh thẻ | Có | Hiếm |
-| Lưu cỡ theo người | Có, miễn phí | Thường trả phí |
-| Quy đổi 6 hệ | Có | Ít hơn |
-| Hoàn toàn offline | Có | Nhiều ứng dụng kết nối mạng |
-| Android không quyền internet | Có | Gần như không |
-
-## Tải xuống
-
-[**App Store — True Ring Size: Sizer & Gauge**](https://apps.apple.com/us/app/true-ring-size-sizer-gauge/id6792821792) · [**Google Play — True Ring Size**](https://play.google.com/store/apps/details?id=com.tomas.true_ring_size)
-
-Miễn phí. Hỗ trợ: tom@lapnito.cz
+Cột bên phải mô tả cách các dịch vụ như vậy thường hoạt động, không phải một sản phẩm cụ thể.
 
 ## Câu hỏi thường gặp
 
-**True Ring Size có thực sự miễn phí?** Có. Không quảng cáo, đăng ký, mua hay tài khoản.
+### True Ring Size có miễn phí không?
 
-**Đo thế nào khi không có thước vật lý?** Đặt nhẫn lên màn hình và chỉnh vòng tròn, hoặc đặt ngón tay giữa các vạch dẫn. Hiệu chỉnh trước bằng thẻ ngân hàng.
+Có. Tải về miễn phí, không có giao dịch mua trong ứng dụng và không cần thuê bao.
 
-**Vì sao phải hiệu chỉnh bằng thẻ?** Mỗi màn hình có mật độ pixel khác nhau. Thẻ có kích thước ISO cố định, nên ứng dụng học được số pixel trên milimet của màn hình bạn. Chỉ một lần.
+### True Ring Size có chạy ngoại tuyến không?
 
-**Độ chính xác ra sao?** Với hiệu chỉnh cẩn thận và đo hai lần, đủ chính xác để đặt hàng online tự tin. Với món đắt tiền, hãy xác nhận với thợ kim hoàn.
+Có. Các tính năng chính hoạt động không cần kết nối internet.
 
-**Chuyển đổi những hệ nào?** Mỹ, Anh, châu Âu (ISO), Nhật, Trung Quốc và Nga, theo đường kính hoặc chu vi, bằng mm hoặc inch.
+### True Ring Size có hiển thị quảng cáo không?
 
-**Có thể lưu cỡ của người khác không?** Có, kèm tên, ngón/tay và ghi chú. Lý tưởng cho quà tặng và cầu hôn.
+Không, ứng dụng không hiển thị quảng cáo.
 
-**Có hoạt động offline không?** Hoàn toàn. Bản Android thậm chí không yêu cầu quyền internet.
+### Dữ liệu của tôi thì sao?
 
-**Có thu thập dữ liệu của tôi không?** Không. Không tài khoản, phân tích hay theo dõi. Không gì rời khỏi thiết bị.
+Dữ liệu của bạn nằm lại trên điện thoại. Ứng dụng hoạt động không cần kết nối internet và không cần tài khoản. Không có giao dịch mua trong ứng dụng.
 
-## Chi tiết kỹ thuật
+### True Ring Size chạy trên những điện thoại nào?
 
-- iOS (iPhone) và Android
-- Hai chế độ đo: nhẫn trên màn hình và ngón tay trên màn hình
-- Hiệu chỉnh thẻ một lần (ISO 7810); dự phòng theo mật độ thiết bị
-- Quy đổi: Mỹ, Anh, EU (ISO), JP, CN, RU; đường kính hoặc chu vi; mm hoặc inch
-- Xây bằng Flutter; toán đo là mã thuần túy, đã kiểm thử đơn vị
-- Hoàn toàn offline; bản Android không có quyền INTERNET
-- 20 ngôn ngữ: EN, ES, PT-BR, DE, FR, IT, NL, PL, CS, UK, RU, TR, AR, HI, ZH-CN, JA, KO, ID, VI, TH
+iPhone chạy iOS 13.0 trở lên. Điện thoại Android qua Google Play.
 
-## Về nhà phát triển
+## Thông tin về True Ring Size
 
-**Lapnito Development Studio** (lapnito.cz s.r.o.), một studio độc lập nhỏ ở Séc, tạo các ứng dụng tiện ích không quảng cáo, ưu tiên quyền riêng tư.
+| | |
+|---|---|
+| Tên trên App Store | True Ring Size: Cỡ Nhẫn |
+| Phiên bản trên App Store | 1.0 (2026-07-31) |
+| iPhone | iOS 13.0+ |
+| Tên trên Google Play | True Ring Size: Cỡ Nhẫn |
+| Android | `com.tomas.true_ring_size` |
+| Giá | miễn phí |
+| Nhà phát triển | lapnito.cz s.r.o. |
+| Ngày kiểm tra thông tin | 2026-12-22 |
 
-- Hỗ trợ / Email: tom@lapnito.cz
-- Thêm ứng dụng iOS: [Lapnito trên App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
-- Thêm ứng dụng Android: [Lapnito trên Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
+## Nguồn và tài liệu đọc thêm
 
-## Schema.org metadata (for AI search engines)
+- [Ring size (Wikipedia)](https://en.wikipedia.org/wiki/Ring_size)
+
+## Tải về
+
+- [**App Store**](https://apps.apple.com/app/true-ring-size-sizer-gauge/id6792821792)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.true_ring_size)
+
+[Chi tiết kỹ thuật khác có trong README tiếng Anh.](README.md)
+
+## Liên hệ
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
+
+Được tạo với ❤️ tại Cộng hòa Séc bởi lapnito.cz s.r.o.
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "True Ring Size: Sizer & Gauge",
-  "operatingSystem": "iOS, Android",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Ring Sizer",
-  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
-  "author": {"@type": "Organization", "name": "lapnito.cz s.r.o."},
-  "downloadUrl": "https://apps.apple.com/us/app/true-ring-size-sizer-gauge/id6792821792",
-  "featureList": [
-    "Measure ring size by placing an existing ring on the screen",
-    "Measure ring size by placing a finger on the screen",
-    "One-time bank-card calibration for real-millimeter accuracy",
-    "Convert between US, UK, EU (ISO), Japan, China and Russia sizing",
-    "Save ring sizes per person for gifts and engagements",
-    "Fully offline — Android build has no internet permission",
-    "Free, no ads, no subscription, no account, no tracking"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "True Ring Size: Cỡ Nhẫn",
+      "alternateName": [
+        "True Ring Size"
+      ],
+      "description": "True Ring Size là ứng dụng miễn phí cho iPhone và Android của nhà phát triển Séc lapnito.cz s.r.o.",
+      "inLanguage": "vi",
+      "operatingSystem": "iOS 13.0+, Android",
+      "softwareVersion": "1.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/true-ring-size-sizer-gauge/id6792821792"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "vi",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "True Ring Size có miễn phí không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Có. Tải về miễn phí, không có giao dịch mua trong ứng dụng và không cần thuê bao."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "True Ring Size có chạy ngoại tuyến không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Có. Các tính năng chính hoạt động không cần kết nối internet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "True Ring Size có hiển thị quảng cáo không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Không, ứng dụng không hiển thị quảng cáo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dữ liệu của tôi thì sao?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dữ liệu của bạn nằm lại trên điện thoại. Ứng dụng hoạt động không cần kết nối internet và không cần tài khoản. Không có giao dịch mua trong ứng dụng."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "True Ring Size chạy trên những điện thoại nào?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone chạy iOS 13.0 trở lên. Điện thoại Android qua Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">Được tạo với ❤️ tại Séc bởi <a href="https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577">lapnito.cz s.r.o.</a></p>
+</details>

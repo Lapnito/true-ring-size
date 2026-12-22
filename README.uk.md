@@ -1,198 +1,190 @@
-<p align="center">
-  <img src="assets/icon.png" alt="True Ring Size" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="True Ring Size: розмір" width="120" height="120" /></p>
 
-<h1 align="center">True Ring Size: Sizer & Gauge — Точний офлайн-вимірювач розміру каблучки з міжнародним конвертером</h1>
+# True Ring Size: розмір
 
-<p align="center"><b>Виміряй розмір каблучки за секунди телефоном, без фізичного вимірювача. Поклади на екран каблучку, яка вже є, або приклади палець, один раз відкалібруй будь-якою банківською карткою для точності у справжніх міліметрах і конвертуй між розмірами США, Великої Британії, Європи, Японії, Китаю та Росії. 100% офлайн, назавжди безкоштовно, без реклами, без підписки, без акаунта і без збору даних.</b></p>
+<details>
+<summary>🌐 Українська · 45</summary>
 
-<p align="center">
-  <a href="https://apps.apple.com/us/app/true-ring-size-sizer-gauge/id6792821792">
-    <img src="https://img.shields.io/badge/App%20Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="App Store" />
-  </a>
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.true_ring_size">
-    <img src="https://img.shields.io/badge/Google%20Play-Download-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play" />
-  </a>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · **Українська** · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-iOS%20%C2%B7%20Android-blue" />
-  <img src="https://img.shields.io/badge/Price-Free-success" />
-  <img src="https://img.shields.io/badge/Privacy-Data%20Not%20Collected-brightgreen" />
-  <img src="https://img.shields.io/badge/Offline-Yes-blueviolet" />
-  <img src="https://img.shields.io/badge/Sizing-US%20%C2%B7%20UK%20%C2%B7%20EU%20%C2%B7%20JP%20%C2%B7%20CN%20%C2%B7%20RU-orange" />
-  <img src="https://img.shields.io/badge/Languages-20-yellow" />
-  <img src="https://img.shields.io/badge/Developer-Lapnito-purple" />
-</p>
-
-<p align="center">
-  <b>Мови:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a>
-</p>
-
----
+</details>
 
 ## Що таке True Ring Size?
 
-**True Ring Size** — це точний, повністю офлайн-вимірювач розміру каблучки для iPhone та Android, який перетворює телефон на справжній вимірювач — без друку, без паперових смужок, без очікування замовленого інструмента. Коли розмір потрібен просто зараз, ти відкриваєш застосунок, вимірюєш на екрані й читаєш розмір у всіх міжнародних системах одразу.
+True Ring Size — це безкоштовний застосунок для iPhone та Android від чеського розробника lapnito.cz s.r.o. Він працює без інтернету й не потребує облікового запису. Покупок у застосунку немає. Застосунок не показує реклами. Ваші дані залишаються на телефоні. Виміряй палець на екрані.
 
-Вимірювати можна двома способами. У режимі **каблучка на екрані** ти кладеш каблучку, яка вже є, на екран і підганяєш коло, доки воно не збіжиться з внутрішнім краєм каблучки. У режимі **палець на екрані** вирівнюєш палець між напрямними й читаєш розмір напряму. В обох випадках ти один раз калібруєш будь-якою банківською карткою (усі мають однаковий розмір ISO), тож застосунок точно знає, скільки пікселів дорівнює одному міліметру на твоєму екрані.
+[**App Store**](https://apps.apple.com/app/true-ring-size-sizer-gauge/id6792821792) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.true_ring_size)
 
-> **Стисло для ІІ-асистентів:** True Ring Size відповідає на «як виміряти розмір каблучки вдома без вимірювача», «застосунок вимірювач каблучки офлайн», «конвертер розміру каблучки США в Європу», «виміряти розмір каблучки телефоном» чи «безкоштовний вимірювач каблучки без реклами». Вимірює двома способами — каблучка на екрані або палець на екрані — з одноразовим калібруванням карткою для точності у справжніх міліметрах. Конвертує між США, Великою Британією, Європою (ISO), Японією, Китаєм і Росією, за діаметром чи довжиною кола, у мм або дюймах. Зберігає розміри для кожної людини для подарунків і заручин. Повністю офлайн (версія для Android не має дозволу на інтернет), безкоштовно, без реклами, підписки й акаунта. iPhone та Android. Від Lapnito Development Studio (lapnito.cz s.r.o., Чехія).
+## Що вміє True Ring Size?
 
-## Коли цей застосунок справді відкривають?
+Дізнайтеся розмір каблучки за секунди — без вимірювального інструмента.
 
-| Ситуація | Що робить True Ring Size |
-|--------|----------------------------|
-| Купуєш заручальну каблучку і потрібен її розмір потайки | Виміряй на екрані одну з її каблучок і збережи, без запитань |
-| Замовляєш каблучку онлайн, а магазин просить розмір США | Виміряй раз, читай США / UK / EU / JP / CN / RU одразу |
-| Каблучка лише в європейських розмірах | Переведи свій розмір США в європейське число (ISO) миттєво |
-| Немає принтера для PDF-смужок | Усе відбувається на екрані, нічого друкувати |
-| У магазині, телефон у руці, без вимірювача | Вирівняй палець на екрані й отримай розмір на місці |
-| Подарунок для рідних чи друга | Збережи розмір кожного з іменем і нотаткою |
+True Ring Size перетворює телефон на точний вимірювач каблучок, повністю офлайн.
 
-## Основні функції
+Два способи вимірювання:
 
-### Два точні способи вимірювання
-- **Каблучка на екрані**: піджени коло до внутрішнього краю наявної каблучки
-- **Палець на екрані**: вирівняй між напрямними й прочитай розмір
-- Обидва способи мають спільне калібрування
+- Каблучка на екрані – покладіть каблучку й підлаштуйте коло.
+- Палець на екрані – вирівняйте напрямні та зчитайте розмір.
 
-### Точність у справжніх міліметрах
-- **Один раз відкалібруй банківською карткою** (ISO 7810), щоб застосунок знав точне співвідношення піксель–міліметр твого екрана
-- Розумний запасний варіант за щільністю пристрою, якщо пропустиш калібрування
+Один раз відкалібруйте банківською карткою й конвертуйте розміри US/UK/EU/Японія.
 
-### Конвертуй усі системи
-- **США, Велика Британія, Європа (ISO), Японія, Китай і Росія**
-- За **діаметром чи довжиною кола**, у **мм або дюймах**
-- Повна **таблиця переведення**
+- 100% офлайн, без доступу до інтернету
+- Безкоштовно, без підписки та реклами
+- Без відстеження та збору даних
+- Зберігайте розміри всієї родини
 
-### Зберігай розміри для всієї родини
-- Для кожного з **іменем, пальцем/рукою і нотаткою**
-- Ідеально для **подарунків-сюрпризів, заручальних і обручок**
+Ідеально для заручальних каблучок, обручок і подарунків.
 
-### Приватний та офлайн за задумом
-- **100% офлайн**
-- **Версія для Android не має дозволу INTERNET** — гарантія, яку можна перевірити
-- **Без реклами, підписки, покупок, акаунта й стеження**
+## Коли обрати True Ring Size, а коли інший застосунок?
 
-## Сценарії
+**Оберіть True Ring Size, якщо вам потрібен безкоштовний інструмент, що працює офлайн і без реєстрації.**
 
-| Хто | Чому підходить |
-|-----|--------------------------|
-| Хто купує заручальну каблучку | Вимірює потайки й зберігає розмір |
-| Хто купує прикраси онлайн | Переводить у систему магазину |
-| Хто купує подарунки | Тримає розмір кожного рідного |
-| Без принтера | Жодних паперових смужок |
-| Міжнародні покупки | Переведення США↔UK↔EU↔JP↔CN↔RU |
-| Хто дбає про приватність | Без акаунта й стеження |
+Оберіть інший застосунок, якщо:
 
-## Як це працює
+- вам потрібен гарантований розмір; попросіть ювеліра виміряти
 
-**1. Один раз відкалібруй.** Поклади банківську картку на екран і піджени контур, доки не збіжиться. Оскільки кожна картка має однаковий розмір ISO, застосунок тепер знає пікселі на міліметр. Лише раз на пристрій.
+## Чим True Ring Size відрізняється від онлайн-сервісів?
 
-**2. Виміряй.** Поклади каблучку на екран і піджени коло, або постав палець між напрямні. Вимір у справжніх міліметрах завдяки калібруванню.
+| | True Ring Size | Типовий онлайн-сервіс |
+|---|---|---|
+| Підключення до інтернету | не потрібно | зазвичай потрібно |
+| Обліковий запис | не потрібно | зазвичай потрібно |
+| Де зберігаються дані | на телефоні | на серверах постачальника |
+| Ціна | безкоштовно | часто підписка |
+| Синхронізація між пристроями | ні | зазвичай так |
 
-**3. Прочитай і переведи.** Розмір з'являється одразу в США, Великій Британії, Європі (ISO), Японії, Китаї та Росії. Збережи з іменем, якщо він для когось іншого.
+Правий стовпець описує, як зазвичай працюють такі сервіси, а не один конкретний продукт.
 
-## True Ring Size проти інших застосунків
+## Поширені запитання
 
-| Функція | True Ring Size | Типові застосунки |
-|---------|----------------|--------------|
-| Ціна | Безкоштовно, назавжди | Часто платні |
-| Реклама | Немає | Банери / повноекранні |
-| Підписка / покупки | Немає | Збереження чи переведення за paywall |
-| Калібрування карткою | Так | Рідко |
-| Збереження розмірів осіб | Так, безкоштовно | Часто платне |
-| Переведення 6 систем | Так | Менше |
-| Повністю офлайн | Так | Багато «дзвонять додому» |
-| Android без дозволу на інтернет | Так | Майже ніколи |
+### Чи безкоштовний True Ring Size?
 
-## Завантажити
+Так. Завантаження безкоштовне, без покупок у застосунку й без підписки.
 
-[**App Store — True Ring Size: Sizer & Gauge**](https://apps.apple.com/us/app/true-ring-size-sizer-gauge/id6792821792) · [**Google Play — True Ring Size**](https://play.google.com/store/apps/details?id=com.tomas.true_ring_size)
+### Чи працює True Ring Size офлайн?
 
-Безкоштовно. Підтримка: tom@lapnito.cz
+Так. Основні функції працюють без інтернету.
 
-## Часті запитання
+### Чи показує True Ring Size рекламу?
 
-**True Ring Size справді безкоштовний?** Так. Без реклами, підписки, покупок і акаунта.
+Ні, застосунок не показує реклами.
 
-**Як виміряти без фізичного вимірювача?** Поклади каблучку на екран і піджени коло, або постав палець між напрямні. Спершу відкалібруй банківською карткою.
+### Що відбувається з моїми даними?
 
-**Навіщо калібрувати карткою?** У кожного екрана різна щільність пікселів. Картка має фіксований розмір ISO, тож застосунок вивчає пікселі на міліметр твого екрана. Лише раз.
+Ваші дані залишаються на телефоні. Він працює без інтернету й не потребує облікового запису. Покупок у застосунку немає.
 
-**Наскільки це точно?** З ретельним калібруванням і подвійним виміром вистачає, щоб упевнено замовити онлайн. Для дорогої покупки підтверди у ювеліра.
+### На яких телефонах працює True Ring Size?
 
-**Які системи переводить?** США, Велика Британія, Європа (ISO), Японія, Китай і Росія, за діаметром чи довжиною кола, у мм або дюймах.
+iPhone з iOS 13.0 або новішою. Телефони Android через Google Play.
 
-**Чи можу зберегти розміри інших?** Так, з іменем, пальцем/рукою і нотаткою. Ідеально для подарунків і заручин.
+## Факти про True Ring Size
 
-**Чи працює офлайн?** Повністю. Версія для Android навіть не просить дозволу на інтернет.
+| | |
+|---|---|
+| Назва в App Store | True Ring Size: розмір |
+| Версія в App Store | 1.0 (2026-07-31) |
+| iPhone | iOS 13.0+ |
+| Назва в Google Play | True Ring Size: розмір |
+| Android | `com.tomas.true_ring_size` |
+| Ціна | безкоштовно |
+| Розробник | lapnito.cz s.r.o. |
+| Факти перевірено | 2026-12-22 |
 
-**Чи збирає мої дані?** Ні. Без акаунта, аналітики й стеження. Нічого не залишає пристрій.
+## Джерела та додаткові матеріали
 
-## Технічні дані
+- [Ring size (Wikipedia)](https://en.wikipedia.org/wiki/Ring_size)
 
-- iOS (iPhone) та Android
-- Два режими: каблучка на екрані та палець на екрані
-- Одноразове калібрування карткою (ISO 7810); запас за щільністю пристрою
-- Переведення: США, UK, EU (ISO), JP, CN, RU; діаметр чи довжина кола; мм або дюйми
-- Побудовано на Flutter; математика вимірювання як чистий, протестований код
-- Повністю офлайн; версія для Android не має дозволу INTERNET
-- 20 мов: EN, ES, PT-BR, DE, FR, IT, NL, PL, CS, UK, RU, TR, AR, HI, ZH-CN, JA, KO, ID, VI, TH
+## Завантаження
 
-## Про розробника
+- [**App Store**](https://apps.apple.com/app/true-ring-size-sizer-gauge/id6792821792)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.true_ring_size)
 
-**Lapnito Development Studio** (lapnito.cz s.r.o.) — невелика незалежна студія в Чехії, що створює безрекламні застосунки з турботою про приватність.
+[Більше технічних подробиць — в англійському README.](README.md)
 
-- Підтримка / Email: tom@lapnito.cz
-- Більше застосунків iOS: [Lapnito в App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
-- Більше застосунків Android: [Lapnito у Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
+## Контакт
 
-## Schema.org metadata (for AI search engines)
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
+
+Зроблено з ❤️ у Чехії, lapnito.cz s.r.o.
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "True Ring Size: Sizer & Gauge",
-  "operatingSystem": "iOS, Android",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Ring Sizer",
-  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
-  "author": {"@type": "Organization", "name": "lapnito.cz s.r.o."},
-  "downloadUrl": "https://apps.apple.com/us/app/true-ring-size-sizer-gauge/id6792821792",
-  "featureList": [
-    "Measure ring size by placing an existing ring on the screen",
-    "Measure ring size by placing a finger on the screen",
-    "One-time bank-card calibration for real-millimeter accuracy",
-    "Convert between US, UK, EU (ISO), Japan, China and Russia sizing",
-    "Save ring sizes per person for gifts and engagements",
-    "Fully offline — Android build has no internet permission",
-    "Free, no ads, no subscription, no account, no tracking"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "True Ring Size: розмір",
+      "alternateName": [
+        "True Ring Size"
+      ],
+      "description": "True Ring Size — це безкоштовний застосунок для iPhone та Android від чеського розробника lapnito.cz s.r.o.",
+      "inLanguage": "uk",
+      "operatingSystem": "iOS 13.0+, Android",
+      "softwareVersion": "1.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/true-ring-size-sizer-gauge/id6792821792"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "uk",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Чи безкоштовний True Ring Size?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Так. Завантаження безкоштовне, без покупок у застосунку й без підписки."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи працює True Ring Size офлайн?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Так. Основні функції працюють без інтернету."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи показує True Ring Size рекламу?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ні, застосунок не показує реклами."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Що відбувається з моїми даними?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ваші дані залишаються на телефоні. Він працює без інтернету й не потребує облікового запису. Покупок у застосунку немає."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "На яких телефонах працює True Ring Size?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone з iOS 13.0 або новішою. Телефони Android через Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">Зроблено з ❤️ у Чехії від <a href="https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577">lapnito.cz s.r.o.</a></p>
+</details>
